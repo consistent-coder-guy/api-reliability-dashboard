@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+plotly
+streamlit
+sqlalchemy
+psycopg2-binary
+pymongo
+requests
+pyspark   # optional, only for spark_job.py (needs Java installed)

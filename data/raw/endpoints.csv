@@ -1,0 +1,9 @@
+endpoint_key,service,method,path,slo_p95_ms,slo_availability
+POST /api/v1/login,auth,POST,/api/v1/login,300,99.9
+POST /api/v1/token/refresh,auth,POST,/api/v1/token/refresh,200,99.5
+GET /api/v1/orders,orders,GET,/api/v1/orders,400,99.5
+POST /api/v1/orders,orders,POST,/api/v1/orders,600,99.5
+POST /api/v1/payments,payments,POST,/api/v1/payments,800,99.9
+GET /api/v1/products,catalog,GET,/api/v1/products,250,99.5
+GET /api/v1/products/search,catalog,GET,/api/v1/products/search,500,99.0
+GET /api/v1/users/profile,users,GET,/api/v1/users/profile,300,99.5

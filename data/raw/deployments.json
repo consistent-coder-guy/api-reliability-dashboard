@@ -1,0 +1,42 @@
+[
+  {
+    "deployment_id": "D-101",
+    "service": "auth",
+    "version": "v3.0.2",
+    "deployed_at": "2026-11-20T15:00:00Z",
+    "changes": [
+      "Dependency upgrade"
+    ],
+    "author": "asha"
+  },
+  {
+    "deployment_id": "D-102",
+    "service": "orders",
+    "version": "v2.4.1",
+    "deployed_at": "2026-11-21T12:00:00Z",
+    "changes": [
+      "New order validation + pricing rules"
+    ],
+    "author": "rohan"
+  },
+  {
+    "deployment_id": "D-103",
+    "service": "orders",
+    "version": "v2.4.2",
+    "deployed_at": "2026-11-22T06:00:00Z",
+    "changes": [
+      "Hotfix: rollback pricing rules"
+    ],
+    "author": "rohan"
+  },
+  {
+    "deployment_id": "D-104",
+    "service": "catalog",
+    "version": "v1.9.0",
+    "deployed_at": "2026-11-22T09:00:00Z",
+    "changes": [
+      "Added product cache"
+    ],
+    "author": "meera"
+  }
+]
